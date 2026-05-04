@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TODO Demo App
 
-## Getting Started
+A simple single page TODO app with a polished app-like interface.
 
-First, run the development server:
+## Stack
+
+- Next.js (App Router)
+- Tailwind CSS
+- shadcn-style UI components
+- Lucide Icons
+- Puter.js (`@heyputer/puter.js`)
+
+## Features
+
+- Create, complete, filter, and delete tasks
+- Responsive layout for desktop and mobile
+- Local persistence in browser storage
+- Optional Puter sign-in and cloud sync with Puter KV
+- AI generated task summary with Puter AI chat
+
+## Run Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev` starts development server
+- `npm run build` builds production app
+- `npm run start` starts production server
+- `npm run lint` runs ESLint
 
-## Learn More
+## License
 
-To learn more about Next.js, take a look at the following resources:
+MIT. See `LICENSE`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Built with Puter.js
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This app uses Puter.js for authentication, key-value cloud storage, and AI chat.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Puter.js docs: [https://docs.puter.com](https://docs.puter.com)
